@@ -1,0 +1,19 @@
+{
+  "version": "0.1.7",
+  "notes": "Instalador de GhostCue para Windows. Desde 0.1.3 la app se actualiza sola (botón Actualizar). Si es la primera vez, descargá el .exe y abrilo con doble clic. Cerrá GhostCue antes de instalar si el setup se queja de un DLL en uso.",
+  "pub_date": "2026-12-11T05:58:53.793Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQnBIbm9UanhjdDlIVU1lYk5KZDVvYXc4MXhOanlxL1RZVWpSeHlIMkVaZVBkVjFpTUQrLzVuNEFnZVVOY1k4NHQ5VTZkdTgwbTdNUmVMUldmSWRkbnloaEVHTFdwcWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY4NzE5CWZpbGU6R2hvc3RDdWVfMC4xLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43CmJnSXVNaWliNzF0aERYNDlxVWsvbzMrcG1OR0R6YXdmVUlIaDZYU0pmcDE5UnFJQmFEakhFQkNYTXk4Ty9kYm1CT3l4c08vcHZuR21wMlRicUoyeENBPT0K",
+      "url": "https://github.com/TobiasAltamirano/ghostcue-updates/releases/download/v0.1.7/GhostCue_0.1.7_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQnBIbm9UanhjdDlIVU1lYk5KZDVvYXc4MXhOanlxL1RZVWpSeHlIMkVaZVBkVjFpTUQrLzVuNEFnZVVOY1k4NHQ5VTZkdTgwbTdNUmVMUldmSWRkbnloaEVHTFdwcWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY4NzE5CWZpbGU6R2hvc3RDdWVfMC4xLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS43CmJnSXVNaWliNzF0aERYNDlxVWsvbzMrcG1OR0R6YXdmVUlIaDZYU0pmcDE5UnFJQmFEakhFQkNYTXk4Ty9kYm1CT3l4c08vcHZuR21wMlRicUoyeENBPT0K",
+      "url": "https://github.com/TobiasAltamirano/ghostcue-updates/releases/download/v0.1.7/GhostCue_0.1.7_x64-setup.exe"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQnBIbm9UanhjdDFRdG96V0xoUnpWYmVQZExKa3V2MWJRSFpRUjlIUGRqMlVrdHZ1eElwOGVQRit5OS9Qbk9xaFlGMmtmVk0wV2VwUmNTZ3ZVZGJwbk1CeFl2RFZFSmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTY4NzE5CWZpbGU6R2hvc3RDdWVfMC4xLjdfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMS43CjlEaVpkdHRFbDVrNFE5WlU2UE9lUmE4c3hBQ0RmYkNxRmtOZkhLZEFmRmpjVlk1MTNMQ2xaSXhRaExOZ0YycDQ5dTRuTHp0VU9uYkRqTjV0eHBlcUJRPT0K",
+      "url": "https://github.com/TobiasAltamirano/ghostcue-updates/releases/download/v0.1.7/GhostCue_0.1.7_x64_en-US.msi"
+    }
+  }
+}

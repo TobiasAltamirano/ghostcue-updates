@@ -1,19 +1,19 @@
 {
-  "version": "0.1.26",
+  "version": "0.1.27",
   "notes": "Instalador de GhostCue para Windows. Desde 0.1.3 la app se actualiza sola (botón Actualizar). Si es la primera vez, descargá el .exe y abrilo con doble clic. Cerrá GhostCue antes de instalar si el setup se queja de un DLL en uso.",
-  "pub_date": "2026-12-12T01:23:13.211Z",
+  "pub_date": "2026-12-12T01:35:33.874Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQnBIbm9UanhjdDUrZjJYNHZ3QjVhTUUyc0ZkU0p2Yk8vRzFkdkpYUk9XQ1NyY2lRVkl5bUwrZTZvV1B3MUZTMnl4Mm5jbUJ5QlFWSC9vUVFLV1pqU21OTmxTUjZpY1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM4NTgwCWZpbGU6R2hvc3RDdWVfMC4xLjI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMjYKUkpaU3c5bEt3cG5nMG81NTVsazZZZWVFeVIydTQ0cXMyNS8rbGxtWGU1OTdyMG9KVU9yS2dWNkcwdmNTd3hua3BxWkwxZTJUMnBwSXZjeDVKRTVoQ1E9PQo=",
-      "url": "https://github.com/TobiasAltamirano/ghostcue-updates/releases/download/v0.1.26/GhostCue_0.1.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQnBIbm9UanhjdDhDdTNDTkQ5QXZ5eTd2TEpMNjdtbzBqL0dJejhGZm9MaDRBdmgwd1hHb2hMRUtyYkxEcUpMZkQrU01Qc0tuSkIzU1VuWHpBbTNlZTArdTFwdmVQcGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM5MzIyCWZpbGU6R2hvc3RDdWVfMC4xLjI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMjcKeFZDN243UEYrZ2FWVENsaHUxVTlsanhRNzFPazlQMUxXUjdsUGJOVVM2VUpxTnkyWGp1OVBvR2N6QWUweVBmTkNhNDR0YTA2TGt5bDhHUlpLSG4vQ2c9PQo=",
+      "url": "https://github.com/TobiasAltamirano/ghostcue-updates/releases/download/v0.1.27/GhostCue_0.1.27_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQnBIbm9UanhjdDUrZjJYNHZ3QjVhTUUyc0ZkU0p2Yk8vRzFkdkpYUk9XQ1NyY2lRVkl5bUwrZTZvV1B3MUZTMnl4Mm5jbUJ5QlFWSC9vUVFLV1pqU21OTmxTUjZpY1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM4NTgwCWZpbGU6R2hvc3RDdWVfMC4xLjI2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMjYKUkpaU3c5bEt3cG5nMG81NTVsazZZZWVFeVIydTQ0cXMyNS8rbGxtWGU1OTdyMG9KVU9yS2dWNkcwdmNTd3hua3BxWkwxZTJUMnBwSXZjeDVKRTVoQ1E9PQo=",
-      "url": "https://github.com/TobiasAltamirano/ghostcue-updates/releases/download/v0.1.26/GhostCue_0.1.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQnBIbm9UanhjdDhDdTNDTkQ5QXZ5eTd2TEpMNjdtbzBqL0dJejhGZm9MaDRBdmgwd1hHb2hMRUtyYkxEcUpMZkQrU01Qc0tuSkIzU1VuWHpBbTNlZTArdTFwdmVQcGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM5MzIyCWZpbGU6R2hvc3RDdWVfMC4xLjI3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMjcKeFZDN243UEYrZ2FWVENsaHUxVTlsanhRNzFPazlQMUxXUjdsUGJOVVM2VUpxTnkyWGp1OVBvR2N6QWUweVBmTkNhNDR0YTA2TGt5bDhHUlpLSG4vQ2c9PQo=",
+      "url": "https://github.com/TobiasAltamirano/ghostcue-updates/releases/download/v0.1.27/GhostCue_0.1.27_x64-setup.exe"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQnBIbm9UanhjdDFkSWVQMnlyQ2VRUFRDd01USlRJbjhTZzdxR3p1REd0cThBa2Nzc1lKYzJBRlcrbXdBUXhGWlRIS0JLRWFROU55RjROR0RuT2VQWlBPUDljOEVZRUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM4NTgwCWZpbGU6R2hvc3RDdWVfMC4xLjI2X3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjEuMjYKNnBQOWJOQ21JY0psalAwWk1Kbm9TaDlXQ3NFREt1cjMvZ3gzdzFaSkdhSk1scUlzWjhZNldpcG5aMWp2Q2JJQXlrOGJOUm1UbGxLclM4cm1Pa0FsQmc9PQo=",
-      "url": "https://github.com/TobiasAltamirano/ghostcue-updates/releases/download/v0.1.26/GhostCue_0.1.26_x64_en-US.msi"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQnBIbm9UanhjdHlWR0lhTjROeHBkR2hmQkZaRFgyYXB1cE5Ua2NkQlc0V0x0TFN3RjB4cnBQWTZ4d2tHbEovN0ttRmt1eGt4WE5vcE81YkZRTEVnRjNrM01EUzR3QVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDM5MzIyCWZpbGU6R2hvc3RDdWVfMC4xLjI3X3g2NF9lbi1VUy5tc2kJdmVyc2lvbjowLjEuMjcKbGVOV29RNGtzNndhMGJpdFE0Wmw3bFl1OW1icnZuM25yUWQ3MlBGbE9WL25qWEdmUnJIS2pLeEV4cDRHYjl6dERybzZmZGpzc280RjhRSkxmdGtTQ0E9PQo=",
+      "url": "https://github.com/TobiasAltamirano/ghostcue-updates/releases/download/v0.1.27/GhostCue_0.1.27_x64_en-US.msi"
     }
   }
 }
